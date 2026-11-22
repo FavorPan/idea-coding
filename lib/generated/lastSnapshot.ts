@@ -8,17 +8,25 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W04",
-  "taken": "2026-11-21T10:40:30.048Z",
+  "taken": "2026-11-22T10:50:06.511Z",
   "counts": {
-    "affaan-m/ECC": 308042,
-    "anomalyco/opencode": 228318,
-    "firecrawl/firecrawl": 205652,
-    "DietrichGebert/ponytail": 195926,
-    "earendil-works/pi": 123125,
-    "colbymchenry/codegraph": 78277,
-    "Fission-AI/OpenSpec": 75384,
-    "mvanhorn/last30days-skill": 71665,
-    "cathrynlavery/diagram-design": 69509,
-    "jingyaogong/minimind": 67899
+    "affaan-m/ECC": 308588,
+    "anomalyco/opencode": 228493,
+    "firecrawl/firecrawl": 206526,
+    "DietrichGebert/ponytail": 196593,
+    "earendil-works/pi": 123264,
+    "colbymchenry/codegraph": 78365,
+    "Fission-AI/OpenSpec": 75440,
+    "mvanhorn/last30days-skill": 72297,
+    "cathrynlavery/diagram-design": 70016,
+    "jingyaogong/minimind": 68356,
+    "phone-harness/phone-harness": 5476,
+    "michael-denyer/pstack-claude": 4686,
+    "mjmirza/app-store-compliance": 3642,
+    "tianma-if/edgeever": 3489,
+    "babygoton/WorkDaddy": 3348,
+    "croffasia/itsaplan": 2482,
+    "HaD0Yun/CozyClay": 2068,
+    "awslabs/cli-agent-orchestrator": 1622
   }
 };
