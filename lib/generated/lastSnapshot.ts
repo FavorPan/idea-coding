@@ -8,25 +8,17 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W04",
-  "taken": "2026-11-22T10:50:06.511Z",
+  "taken": "2026-11-23T11:50:05.921Z",
   "counts": {
-    "affaan-m/ECC": 308588,
-    "anomalyco/opencode": 228493,
-    "firecrawl/firecrawl": 206526,
-    "DietrichGebert/ponytail": 196593,
-    "earendil-works/pi": 123264,
-    "colbymchenry/codegraph": 78365,
-    "Fission-AI/OpenSpec": 75440,
-    "mvanhorn/last30days-skill": 72297,
-    "cathrynlavery/diagram-design": 70016,
-    "jingyaogong/minimind": 68356,
-    "phone-harness/phone-harness": 5476,
-    "michael-denyer/pstack-claude": 4686,
-    "mjmirza/app-store-compliance": 3642,
-    "tianma-if/edgeever": 3489,
-    "babygoton/WorkDaddy": 3348,
-    "croffasia/itsaplan": 2482,
-    "HaD0Yun/CozyClay": 2068,
-    "awslabs/cli-agent-orchestrator": 1622
+    "affaan-m/ECC": 309264,
+    "anomalyco/opencode": 228714,
+    "firecrawl/firecrawl": 207445,
+    "DietrichGebert/ponytail": 197221,
+    "earendil-works/pi": 123454,
+    "colbymchenry/codegraph": 78476,
+    "Fission-AI/OpenSpec": 75528,
+    "mvanhorn/last30days-skill": 73103,
+    "cathrynlavery/diagram-design": 70649,
+    "jingyaogong/minimind": 69183
   }
 };
