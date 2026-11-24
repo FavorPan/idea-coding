@@ -8,17 +8,17 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W04",
-  "taken": "2026-11-23T11:50:05.921Z",
+  "taken": "2026-11-24T13:18:23.431Z",
   "counts": {
-    "affaan-m/ECC": 309264,
-    "anomalyco/opencode": 228714,
-    "firecrawl/firecrawl": 207445,
-    "DietrichGebert/ponytail": 197221,
-    "earendil-works/pi": 123454,
-    "colbymchenry/codegraph": 78476,
-    "Fission-AI/OpenSpec": 75528,
-    "mvanhorn/last30days-skill": 73103,
-    "cathrynlavery/diagram-design": 70649,
-    "jingyaogong/minimind": 69183
+    "affaan-m/ECC": 309906,
+    "anomalyco/opencode": 228895,
+    "firecrawl/firecrawl": 208450,
+    "DietrichGebert/ponytail": 197816,
+    "earendil-works/pi": 123655,
+    "colbymchenry/codegraph": 78583,
+    "Fission-AI/OpenSpec": 75612,
+    "mvanhorn/last30days-skill": 73842,
+    "cathrynlavery/diagram-design": 71511,
+    "jingyaogong/minimind": 69940
   }
 };

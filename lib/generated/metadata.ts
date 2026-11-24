@@ -9,7 +9,7 @@ interface GeneratedMeta {
 }
 
 export const generatedMeta: GeneratedMeta = {
-  "refreshedAt": "2026-11-23T11:50:05.921Z",
+  "refreshedAt": "2026-11-24T13:18:23.432Z",
   "topics": [
     "trending"
   ],
