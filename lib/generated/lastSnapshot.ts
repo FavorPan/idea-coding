@@ -7,18 +7,18 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W04",
-  "taken": "2026-11-24T13:18:23.431Z",
+  "week": "2026-W05",
+  "taken": "2026-11-25T12:09:19.938Z",
   "counts": {
-    "affaan-m/ECC": 309906,
-    "anomalyco/opencode": 228895,
-    "firecrawl/firecrawl": 208450,
-    "DietrichGebert/ponytail": 197816,
-    "earendil-works/pi": 123655,
-    "colbymchenry/codegraph": 78583,
-    "Fission-AI/OpenSpec": 75612,
-    "mvanhorn/last30days-skill": 73842,
-    "cathrynlavery/diagram-design": 71511,
-    "jingyaogong/minimind": 69940
+    "affaan-m/ECC": 310467,
+    "anomalyco/opencode": 229083,
+    "firecrawl/firecrawl": 209512,
+    "DietrichGebert/ponytail": 198429,
+    "earendil-works/pi": 123806,
+    "colbymchenry/codegraph": 78666,
+    "Fission-AI/OpenSpec": 75696,
+    "mvanhorn/last30days-skill": 74719,
+    "cathrynlavery/diagram-design": 72555,
+    "jingyaogong/minimind": 70713
   }
 };
