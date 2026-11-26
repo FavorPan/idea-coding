@@ -8,17 +8,23 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W05",
-  "taken": "2026-11-25T12:09:19.938Z",
+  "taken": "2026-11-26T11:56:48.570Z",
   "counts": {
-    "affaan-m/ECC": 310467,
-    "anomalyco/opencode": 229083,
-    "firecrawl/firecrawl": 209512,
-    "DietrichGebert/ponytail": 198429,
-    "earendil-works/pi": 123806,
-    "colbymchenry/codegraph": 78666,
-    "Fission-AI/OpenSpec": 75696,
-    "mvanhorn/last30days-skill": 74719,
-    "cathrynlavery/diagram-design": 72555,
-    "jingyaogong/minimind": 70713
+    "affaan-m/ECC": 310985,
+    "anomalyco/opencode": 229318,
+    "firecrawl/firecrawl": 210514,
+    "DietrichGebert/ponytail": 199076,
+    "earendil-works/pi": 124001,
+    "colbymchenry/codegraph": 78755,
+    "Fission-AI/OpenSpec": 75772,
+    "mvanhorn/last30days-skill": 75439,
+    "cathrynlavery/diagram-design": 73494,
+    "jingyaogong/minimind": 71389,
+    "phone-harness/phone-harness": 5865,
+    "michael-denyer/pstack-claude": 4903,
+    "samuelgursky/davinci-resolve-mcp": 4380,
+    "babygoton/WorkDaddy": 3497,
+    "croffasia/itsaplan": 2675,
+    "awslabs/cli-agent-orchestrator": 1688
   }
 };
