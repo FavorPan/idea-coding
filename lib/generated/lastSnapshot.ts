@@ -8,25 +8,23 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W05",
-  "taken": "2026-11-27T11:48:10.139Z",
+  "taken": "2026-11-28T11:23:52.499Z",
   "counts": {
-    "affaan-m/ECC": 311520,
-    "anomalyco/opencode": 229538,
-    "firecrawl/firecrawl": 211292,
-    "DietrichGebert/ponytail": 199662,
-    "earendil-works/pi": 124201,
-    "colbymchenry/codegraph": 78858,
-    "mvanhorn/last30days-skill": 76088,
-    "Fission-AI/OpenSpec": 75867,
-    "cathrynlavery/diagram-design": 74199,
-    "jingyaogong/minimind": 72029,
-    "phone-harness/phone-harness": 6050,
-    "pytorch/torchtitan": 5996,
-    "michael-denyer/pstack-claude": 4942,
-    "samuelgursky/davinci-resolve-mcp": 4451,
-    "tianma-if/edgeever": 3635,
-    "babygoton/WorkDaddy": 3526,
-    "croffasia/itsaplan": 2697,
-    "awslabs/cli-agent-orchestrator": 1703
+    "affaan-m/ECC": 312108,
+    "anomalyco/opencode": 229701,
+    "firecrawl/firecrawl": 211960,
+    "DietrichGebert/ponytail": 200418,
+    "earendil-works/pi": 124438,
+    "colbymchenry/codegraph": 79001,
+    "mvanhorn/last30days-skill": 76565,
+    "Fission-AI/OpenSpec": 75935,
+    "cathrynlavery/diagram-design": 74667,
+    "jingyaogong/minimind": 72396,
+    "phone-harness/phone-harness": 6228,
+    "pytorch/torchtitan": 6001,
+    "michael-denyer/pstack-claude": 4971,
+    "babygoton/WorkDaddy": 3548,
+    "HaD0Yun/CozyClay": 1894,
+    "awslabs/cli-agent-orchestrator": 1731
   }
 };
