@@ -8,23 +8,26 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W05",
-  "taken": "2026-11-28T11:23:52.499Z",
+  "taken": "2026-11-29T11:33:20.930Z",
   "counts": {
-    "affaan-m/ECC": 312108,
-    "anomalyco/opencode": 229701,
-    "firecrawl/firecrawl": 211960,
-    "DietrichGebert/ponytail": 200418,
-    "earendil-works/pi": 124438,
-    "colbymchenry/codegraph": 79001,
-    "mvanhorn/last30days-skill": 76565,
-    "Fission-AI/OpenSpec": 75935,
-    "cathrynlavery/diagram-design": 74667,
-    "jingyaogong/minimind": 72396,
-    "phone-harness/phone-harness": 6228,
-    "pytorch/torchtitan": 6001,
-    "michael-denyer/pstack-claude": 4971,
-    "babygoton/WorkDaddy": 3548,
-    "HaD0Yun/CozyClay": 1894,
-    "awslabs/cli-agent-orchestrator": 1731
+    "affaan-m/ECC": 312707,
+    "anomalyco/opencode": 229899,
+    "firecrawl/firecrawl": 212587,
+    "DietrichGebert/ponytail": 201076,
+    "earendil-works/pi": 124628,
+    "colbymchenry/codegraph": 79116,
+    "Fission-AI/OpenSpec": 75966,
+    "cathrynlavery/diagram-design": 75183,
+    "jingyaogong/minimind": 72732,
+    "cursor/plugins": 20264,
+    "zhouxiaoka/autoclip": 18382,
+    "Tracer-Cloud/opensre": 16542,
+    "google-labs-code/stitch-skills": 14043,
+    "openvinotoolkit/openvino": 13090,
+    "wonderwhy-er/DesktopCommanderMCP": 10463,
+    "SWE-agent/mini-swe-agent": 10170,
+    "superdesigndev/treg": 9896,
+    "mjmirza/app-store-compliance": 8901,
+    "google-research/paper-orchestra": 6817
   }
 };
