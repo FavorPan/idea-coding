@@ -7,26 +7,19 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W05",
-  "taken": "2026-11-30T13:00:23.520Z",
+  "week": "2026-W01",
+  "taken": "2026-12-01T20:32:45.719Z",
   "counts": {
-    "affaan-m/ECC": 313326,
-    "anomalyco/opencode": 230141,
-    "firecrawl/firecrawl": 213385,
-    "DietrichGebert/ponytail": 201906,
-    "earendil-works/pi": 124844,
-    "colbymchenry/codegraph": 79228,
-    "mvanhorn/last30days-skill": 77897,
-    "Fission-AI/OpenSpec": 76040,
-    "cathrynlavery/diagram-design": 75892,
-    "jingyaogong/minimind": 73433,
-    "phone-harness/phone-harness": 6495,
-    "pytorch/torchtitan": 6015,
-    "michael-denyer/pstack-claude": 5036,
-    "tianma-if/edgeever": 3830,
-    "babygoton/WorkDaddy": 3595,
-    "chrisryugj/kordoc": 3179,
-    "croffasia/itsaplan": 2780,
-    "awslabs/cli-agent-orchestrator": 1771
+    "affaan-m/ECC": 314430,
+    "anomalyco/opencode": 230449,
+    "DietrichGebert/ponytail": 202859,
+    "earendil-works/pi": 125086,
+    "colbymchenry/codegraph": 79352,
+    "mvanhorn/last30days-skill": 78843,
+    "cathrynlavery/diagram-design": 77077,
+    "Fission-AI/OpenSpec": 76190,
+    "jingyaogong/minimind": 74230,
+    "HKUDS/CLI-Anything": 69344,
+    "croffasia/itsaplan": 2816
   }
 };
