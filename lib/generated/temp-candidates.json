@@ -5,7 +5,7 @@
     "fullName": "affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "language": "JavaScript",
-    "stargazersCount": 315345,
+    "stargazersCount": 316052,
     "url": "https://github.com/affaan-m/ECC",
     "track": "stars",
     "topic": "trending"
@@ -16,7 +16,7 @@
     "fullName": "anomalyco/opencode",
     "description": "The open source coding agent.",
     "language": "TypeScript",
-    "stargazersCount": 230695,
+    "stargazersCount": 230914,
     "url": "https://github.com/anomalyco/opencode",
     "track": "stars",
     "topic": "trending"
@@ -27,7 +27,7 @@
     "fullName": "DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
-    "stargazersCount": 203683,
+    "stargazersCount": 204371,
     "url": "https://github.com/DietrichGebert/ponytail",
     "track": "stars",
     "topic": "trending"
@@ -38,7 +38,7 @@
     "fullName": "earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
     "language": "TypeScript",
-    "stargazersCount": 125311,
+    "stargazersCount": 125511,
     "url": "https://github.com/earendil-works/pi",
     "track": "stars",
     "topic": "trending"
@@ -49,7 +49,7 @@
     "fullName": "mvanhorn/last30days-skill",
     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "language": "Python",
-    "stargazersCount": 79614,
+    "stargazersCount": 80318,
     "url": "https://github.com/mvanhorn/last30days-skill",
     "track": "stars",
     "topic": "trending"
@@ -60,7 +60,7 @@
     "fullName": "colbymchenry/codegraph",
     "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
     "language": "TypeScript",
-    "stargazersCount": 79438,
+    "stargazersCount": 79516,
     "url": "https://github.com/colbymchenry/codegraph",
     "track": "stars",
     "topic": "trending"
@@ -71,7 +71,7 @@
     "fullName": "cathrynlavery/diagram-design",
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "language": "HTML",
-    "stargazersCount": 77918,
+    "stargazersCount": 78673,
     "url": "https://github.com/cathrynlavery/diagram-design",
     "track": "stars",
     "topic": "trending"
@@ -82,7 +82,7 @@
     "fullName": "Fission-AI/OpenSpec",
     "description": "Spec-driven development (SDD) for AI coding assistants.",
     "language": "TypeScript",
-    "stargazersCount": 76292,
+    "stargazersCount": 76368,
     "url": "https://github.com/Fission-AI/OpenSpec",
     "track": "stars",
     "topic": "trending"
@@ -93,7 +93,7 @@
     "fullName": "jingyaogong/minimind",
     "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
     "language": "Python",
-    "stargazersCount": 74839,
+    "stargazersCount": 75364,
     "url": "https://github.com/jingyaogong/minimind",
     "track": "stars",
     "topic": "trending"
@@ -104,7 +104,7 @@
     "fullName": "HKUDS/CLI-Anything",
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
     "language": "Python",
-    "stargazersCount": 69999,
+    "stargazersCount": 70641,
     "url": "https://github.com/HKUDS/CLI-Anything",
     "track": "stars",
     "topic": "trending"
@@ -115,7 +115,7 @@
     "fullName": "twentyhq/twenty",
     "description": "The open alternative to Salesforce, designed for AI.",
     "language": "TypeScript",
-    "stargazersCount": 61821,
+    "stargazersCount": 61871,
     "url": "https://github.com/twentyhq/twenty",
     "track": "stars",
     "topic": "trending"
@@ -126,7 +126,7 @@
     "fullName": "Imbad0202/academic-research-skills",
     "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
     "language": "Python",
-    "stargazersCount": 59426,
+    "stargazersCount": 59575,
     "url": "https://github.com/Imbad0202/academic-research-skills",
     "track": "stars",
     "topic": "trending"
@@ -137,7 +137,7 @@
     "fullName": "wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
     "language": "Python",
-    "stargazersCount": 43165,
+    "stargazersCount": 43198,
     "url": "https://github.com/wshobson/agents",
     "track": "stars",
     "topic": "trending"
@@ -148,7 +148,7 @@
     "fullName": "agentscope-ai/agentscope",
     "description": "Build and run agents you can see, understand and trust.",
     "language": "Python",
-    "stargazersCount": 37074,
+    "stargazersCount": 37149,
     "url": "https://github.com/agentscope-ai/agentscope",
     "track": "stars",
     "topic": "trending"
@@ -159,7 +159,7 @@
     "fullName": "openai/codex-plugin-cc",
     "description": "Use Codex from Claude Code to review code or delegate tasks.",
     "language": "JavaScript",
-    "stargazersCount": 35630,
+    "stargazersCount": 35677,
     "url": "https://github.com/openai/codex-plugin-cc",
     "track": "stars",
     "topic": "trending"
@@ -170,7 +170,7 @@
     "fullName": "vercel-labs/agent-skills",
     "description": "Vercel's official collection of agent skills",
     "language": "JavaScript",
-    "stargazersCount": 35366,
+    "stargazersCount": 35426,
     "url": "https://github.com/vercel-labs/agent-skills",
     "track": "stars",
     "topic": "trending"
@@ -181,7 +181,7 @@
     "fullName": "elementalsouls/Claude-BugHunter",
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
     "language": "Python",
-    "stargazersCount": 33218,
+    "stargazersCount": 34606,
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "track": "stars",
     "topic": "trending"
@@ -192,7 +192,7 @@
     "fullName": "mastra-ai/mastra",
     "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
     "language": "TypeScript",
-    "stargazersCount": 29975,
+    "stargazersCount": 30002,
     "url": "https://github.com/mastra-ai/mastra",
     "track": "stars",
     "topic": "trending"
@@ -203,19 +203,8 @@
     "fullName": "bendlang/bend",
     "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
     "language": "TypeScript",
-    "stargazersCount": 26142,
+    "stargazersCount": 26170,
     "url": "https://github.com/bendlang/bend",
-    "track": "stars",
-    "topic": "trending"
-  },
-  {
-    "repo": "cursor/plugins",
-    "name": "plugins",
-    "fullName": "cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "language": "TypeScript",
-    "stargazersCount": 21111,
-    "url": "https://github.com/cursor/plugins",
     "track": "stars",
     "topic": "trending"
   },
@@ -225,8 +214,19 @@
     "fullName": "zhouxiaoka/autoclip",
     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "language": "Python",
-    "stargazersCount": 21012,
+    "stargazersCount": 21686,
     "url": "https://github.com/zhouxiaoka/autoclip",
+    "track": "stars",
+    "topic": "trending"
+  },
+  {
+    "repo": "cursor/plugins",
+    "name": "plugins",
+    "fullName": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stargazersCount": 21422,
+    "url": "https://github.com/cursor/plugins",
     "track": "stars",
     "topic": "trending"
   },
@@ -236,7 +236,7 @@
     "fullName": "Tracer-Cloud/opensre",
     "description": "The open-source agent for CI/CD reliability.",
     "language": "Python",
-    "stargazersCount": 17623,
+    "stargazersCount": 18070,
     "url": "https://github.com/Tracer-Cloud/opensre",
     "track": "stars",
     "topic": "trending"
@@ -247,7 +247,7 @@
     "fullName": "google-labs-code/stitch-skills",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "language": "TypeScript",
-    "stargazersCount": 15732,
+    "stargazersCount": 16202,
     "url": "https://github.com/google-labs-code/stitch-skills",
     "track": "stars",
     "topic": "trending"
@@ -258,7 +258,7 @@
     "fullName": "openvinotoolkit/openvino",
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
     "language": "C++",
-    "stargazersCount": 13616,
+    "stargazersCount": 13763,
     "url": "https://github.com/openvinotoolkit/openvino",
     "track": "stars",
     "topic": "trending"
@@ -269,7 +269,7 @@
     "fullName": "mjmirza/app-store-compliance",
     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
     "language": "Shell",
-    "stargazersCount": 10616,
+    "stargazersCount": 11008,
     "url": "https://github.com/mjmirza/app-store-compliance",
     "track": "stars",
     "topic": "trending"
@@ -280,7 +280,7 @@
     "fullName": "wonderwhy-er/DesktopCommanderMCP",
     "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
     "language": "JavaScript",
-    "stargazersCount": 10511,
+    "stargazersCount": 10519,
     "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
     "track": "stars",
     "topic": "trending"
@@ -291,7 +291,7 @@
     "fullName": "SWE-agent/mini-swe-agent",
     "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
     "language": "Python",
-    "stargazersCount": 10261,
+    "stargazersCount": 10294,
     "url": "https://github.com/SWE-agent/mini-swe-agent",
     "track": "stars",
     "topic": "trending"
@@ -302,7 +302,7 @@
     "fullName": "superdesigndev/treg",
     "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
     "language": "Python",
-    "stargazersCount": 10130,
+    "stargazersCount": 10192,
     "url": "https://github.com/superdesigndev/treg",
     "track": "stars",
     "topic": "trending"
@@ -313,7 +313,7 @@
     "fullName": "google-research/paper-orchestra",
     "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
     "language": "Python",
-    "stargazersCount": 7161,
+    "stargazersCount": 7238,
     "url": "https://github.com/google-research/paper-orchestra",
     "track": "stars",
     "topic": "trending"
@@ -324,7 +324,7 @@
     "fullName": "phone-harness/phone-harness",
     "description": "let your agent control your phone",
     "language": "Python",
-    "stargazersCount": 6646,
+    "stargazersCount": 6709,
     "url": "https://github.com/phone-harness/phone-harness",
     "track": "stars",
     "topic": "trending"
@@ -335,7 +335,7 @@
     "fullName": "pytorch/torchtitan",
     "description": "A PyTorch native platform for training generative AI models",
     "language": "Python",
-    "stargazersCount": 6042,
+    "stargazersCount": 6054,
     "url": "https://github.com/pytorch/torchtitan",
     "track": "stars",
     "topic": "trending"
@@ -346,7 +346,7 @@
     "fullName": "michael-denyer/pstack-claude",
     "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
     "language": "JavaScript",
-    "stargazersCount": 5159,
+    "stargazersCount": 5206,
     "url": "https://github.com/michael-denyer/pstack-claude",
     "track": "stars",
     "topic": "trending"
@@ -357,7 +357,7 @@
     "fullName": "samuelgursky/davinci-resolve-mcp",
     "description": "MCP server integration for DaVinci Resolve Studio",
     "language": "Python",
-    "stargazersCount": 4557,
+    "stargazersCount": 4583,
     "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
     "track": "stars",
     "topic": "trending"
@@ -368,19 +368,8 @@
     "fullName": "tianma-if/edgeever",
     "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
     "language": "TypeScript",
-    "stargazersCount": 3883,
+    "stargazersCount": 3944,
     "url": "https://github.com/tianma-if/edgeever",
-    "track": "stars",
-    "topic": "trending"
-  },
-  {
-    "repo": "babygoton/WorkDaddy",
-    "name": "WorkDaddy",
-    "fullName": "babygoton/WorkDaddy",
-    "description": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
-    "language": "JavaScript",
-    "stargazersCount": 3665,
-    "url": "https://github.com/babygoton/WorkDaddy",
     "track": "stars",
     "topic": "trending"
   },
@@ -390,7 +379,7 @@
     "fullName": "croffasia/itsaplan",
     "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
     "language": "TypeScript",
-    "stargazersCount": 2843,
+    "stargazersCount": 2861,
     "url": "https://github.com/croffasia/itsaplan",
     "track": "stars",
     "topic": "trending"
@@ -401,7 +390,7 @@
     "fullName": "awslabs/cli-agent-orchestrator",
     "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
     "language": "Python",
-    "stargazersCount": 1835,
+    "stargazersCount": 1868,
     "url": "https://github.com/awslabs/cli-agent-orchestrator",
     "track": "stars",
     "topic": "trending"
