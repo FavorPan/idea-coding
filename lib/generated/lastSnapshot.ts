@@ -7,18 +7,17 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W02",
-  "taken": "2026-12-05T11:31:05.845Z",
+  "week": "2026-W01",
+  "taken": "2026-12-06T11:25:46.604Z",
   "counts": {
-    "affaan-m/ECC": 316784,
-    "nextlevelbuilder/ui-ux-pro-max-skill": 159010,
-    "stablyai/orca": 157361,
-    "ggml-org/llama.cpp": 137388,
-    "VoltAgent/awesome-design-md": 133973,
-    "karpathy/autoresearch": 101285,
-    "unslothai/unsloth": 80956,
-    "Alishahryar1/free-claude-code": 76852,
-    "ayghri/i-have-adhd": 64490,
-    "ChromeDevTools/chrome-devtools-mcp": 60774
+    "openclaw/openclaw": 395720,
+    "nextlevelbuilder/ui-ux-pro-max-skill": 159669,
+    "karpathy/autoresearch": 101474,
+    "cheaper-inference/OmniRoute": 92501,
+    "unslothai/unsloth": 81414,
+    "Alishahryar1/free-claude-code": 77619,
+    "ChromeDevTools/chrome-devtools-mcp": 61160,
+    "ashishpatel26/500-AI-Agents-Projects": 41082,
+    "mksglu/context-mode": 34886
   }
 };
