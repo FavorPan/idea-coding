@@ -7,18 +7,18 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W02",
-  "taken": "2026-12-09T15:58:25.448Z",
+  "week": "2026-W03",
+  "taken": "2026-12-10T17:45:23.865Z",
   "counts": {
-    "affaan-m/ECC": 319994,
-    "stablyai/orca": 168849,
-    "tt-a1i/archify": 106702,
-    "koala73/worldmonitor": 91761,
-    "ruvnet/ruflo": 83695,
-    "unslothai/unsloth": 82754,
-    "Fission-AI/OpenSpec": 76763,
-    "bilawalsidhu/gods-eye-view": 68767,
-    "hindsightai/hindsight": 67704,
-    "ChromeDevTools/chrome-devtools-mcp": 62758
+    "affaan-m/ECC": 320737,
+    "NousResearch/hermes-agent": 270066,
+    "stablyai/orca": 172263,
+    "Graphify-Labs/graphify": 159447,
+    "anthropics/claude-code": 158818,
+    "Shubhamsaboo/awesome-llm-apps": 147547,
+    "addyosmani/agent-skills": 123952,
+    "pingdotgg/t3code": 95599,
+    "koala73/worldmonitor": 92141,
+    "ruvnet/ruflo": 84016
   }
 };
