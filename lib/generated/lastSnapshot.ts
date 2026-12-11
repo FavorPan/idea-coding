@@ -8,17 +8,29 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W03",
-  "taken": "2026-12-10T17:45:23.865Z",
+  "taken": "2026-12-11T19:04:43.257Z",
   "counts": {
-    "affaan-m/ECC": 320737,
-    "NousResearch/hermes-agent": 270066,
-    "stablyai/orca": 172263,
-    "Graphify-Labs/graphify": 159447,
-    "anthropics/claude-code": 158818,
-    "Shubhamsaboo/awesome-llm-apps": 147547,
-    "addyosmani/agent-skills": 123952,
-    "pingdotgg/t3code": 95599,
-    "koala73/worldmonitor": 92141,
-    "ruvnet/ruflo": 84016
+    "DietrichGebert/ponytail": 209169,
+    "stablyai/orca": 175501,
+    "anthropics/claude-code": 158994,
+    "garrytan/gstack": 143576,
+    "addyosmani/agent-skills": 124183,
+    "pingdotgg/t3code": 96837,
+    "koala73/worldmonitor": 92828,
+    "cloudflare/security-audit-skill": 84903,
+    "ComposioHQ/awesome-claude-skills": 81455,
+    "hindsightai/hindsight": 70698,
+    "OpenWhispr/openwhispr": 13096,
+    "XiaomingX/ai-money-maker-handbook": 12030,
+    "BitterSecurity/Decepticon": 10968,
+    "MervinPraison/PraisonAI": 10000,
+    "tiagozip/cap": 8694,
+    "PurpleDoubleD/locally-uncensored": 7952,
+    "AienTech/dossier": 5876,
+    "usemoss/moss": 4557,
+    "ArnasDon/wacrm": 4381,
+    "majidmanzarpour/threejs-game-skills": 3676,
+    "MiniMax-AI/minimax-code": 3289,
+    "forcedotcom/sf-skills": 1477
   }
 };
