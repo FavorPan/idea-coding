@@ -7,22 +7,16 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W03",
-  "taken": "2026-12-12T17:45:56.604Z",
+  "week": "2026-W02",
+  "taken": "2026-12-13T17:02:32.304Z",
   "counts": {
-    "openclaw/openclaw": 396058,
-    "DietrichGebert/ponytail": 210271,
-    "anthropics/claude-code": 159063,
-    "addyosmani/agent-skills": 124334,
-    "karpathy/autoresearch": 102094,
-    "koala73/worldmonitor": 93373,
-    "cloudflare/security-audit-skill": 86071,
-    "ComposioHQ/awesome-claude-skills": 81523,
-    "hindsightai/hindsight": 71913,
-    "Ar9av/obsidian-wiki": 3958,
-    "MiniMax-AI/minimax-code": 3464,
-    "EthanYoQ/Pagekin": 3262,
-    "davidondrej/cloudroom": 2455,
-    "forcedotcom/sf-skills": 1580
+    "openclaw/openclaw": 396103,
+    "DietrichGebert/ponytail": 211556,
+    "tt-a1i/archify": 109447,
+    "heygen-com/hyperframes": 101646,
+    "koala73/worldmonitor": 93955,
+    "cloudflare/security-audit-skill": 86801,
+    "hindsightai/hindsight": 72476,
+    "tashfeenahmed/freellmapi": 65182
   }
 };
