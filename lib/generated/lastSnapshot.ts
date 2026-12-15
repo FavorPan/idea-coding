@@ -8,16 +8,16 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W03",
-  "taken": "2026-12-14T18:34:27.672Z",
+  "taken": "2026-12-15T22:39:57.782Z",
   "counts": {
-    "NousResearch/hermes-agent": 272166,
-    "DietrichGebert/ponytail": 213055,
-    "Shubhamsaboo/awesome-llm-apps": 148079,
-    "immich-app/immich": 121434,
-    "tt-a1i/archify": 110202,
-    "heygen-com/hyperframes": 103674,
-    "koala73/worldmonitor": 94714,
-    "cloudflare/security-audit-skill": 87569,
-    "Alishahryar1/free-claude-code": 79872
+    "openclaw/openclaw": 396257,
+    "NousResearch/hermes-agent": 272976,
+    "DietrichGebert/ponytail": 213890,
+    "heygen-com/hyperframes": 106586,
+    "Alishahryar1/free-claude-code": 80447,
+    "KeygraphHQ/shannon": 54430,
+    "anthropics/claude-plugins-official": 49949,
+    "mksglu/context-mode": 41122,
+    "oraios/serena": 32273
   }
 };
