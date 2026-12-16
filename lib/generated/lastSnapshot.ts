@@ -8,16 +8,17 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W03",
-  "taken": "2026-12-15T22:39:57.782Z",
+  "taken": "2026-12-16T13:58:52.501Z",
   "counts": {
-    "openclaw/openclaw": 396257,
-    "NousResearch/hermes-agent": 272976,
-    "DietrichGebert/ponytail": 213890,
-    "heygen-com/hyperframes": 106586,
-    "Alishahryar1/free-claude-code": 80447,
-    "KeygraphHQ/shannon": 54430,
-    "anthropics/claude-plugins-official": 49949,
-    "mksglu/context-mode": 41122,
-    "oraios/serena": 32273
+    "addyosmani/agent-skills": 125205,
+    "heygen-com/hyperframes": 107932,
+    "shanraisshan/claude-code-best-practice": 70798,
+    "wshobson/agents": 43804,
+    "mksglu/context-mode": 41615,
+    "anthropics/knowledge-work-plugins": 38278,
+    "promptfoo/promptfoo": 28495,
+    "BitterSecurity/Decepticon": 17303,
+    "jamwithai/production-agentic-rag-course": 10724,
+    "openai/plugins": 9590
   }
 };
