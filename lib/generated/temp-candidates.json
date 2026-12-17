@@ -5,7 +5,7 @@
     "fullName": "addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
     "language": "JavaScript",
-    "stargazersCount": 125205,
+    "stargazersCount": 125371,
     "url": "https://github.com/addyosmani/agent-skills",
     "track": "stars",
     "topic": "trending"
@@ -16,7 +16,7 @@
     "fullName": "heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "language": "TypeScript",
-    "stargazersCount": 107932,
+    "stargazersCount": 109244,
     "url": "https://github.com/heygen-com/hyperframes",
     "track": "stars",
     "topic": "trending"
@@ -27,7 +27,7 @@
     "fullName": "shanraisshan/claude-code-best-practice",
     "description": "from vibe coding to agentic engineering - practice makes claude perfect",
     "language": "HTML",
-    "stargazersCount": 70798,
+    "stargazersCount": 71775,
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "track": "stars",
     "topic": "trending"
@@ -38,7 +38,7 @@
     "fullName": "wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
     "language": "Python",
-    "stargazersCount": 43804,
+    "stargazersCount": 43866,
     "url": "https://github.com/wshobson/agents",
     "track": "stars",
     "topic": "trending"
@@ -49,7 +49,7 @@
     "fullName": "mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "language": "JavaScript",
-    "stargazersCount": 41615,
+    "stargazersCount": 41923,
     "url": "https://github.com/mksglu/context-mode",
     "track": "stars",
     "topic": "trending"
@@ -60,7 +60,7 @@
     "fullName": "anthropics/knowledge-work-plugins",
     "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
     "language": "Python",
-    "stargazersCount": 38278,
+    "stargazersCount": 38339,
     "url": "https://github.com/anthropics/knowledge-work-plugins",
     "track": "stars",
     "topic": "trending"
@@ -71,7 +71,7 @@
     "fullName": "promptfoo/promptfoo",
     "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
     "language": "TypeScript",
-    "stargazersCount": 28495,
+    "stargazersCount": 28535,
     "url": "https://github.com/promptfoo/promptfoo",
     "track": "stars",
     "topic": "trending"
@@ -82,7 +82,7 @@
     "fullName": "BitterSecurity/Decepticon",
     "description": "Autonomous Hacking Agent for Red Team",
     "language": "Python",
-    "stargazersCount": 17303,
+    "stargazersCount": 18437,
     "url": "https://github.com/BitterSecurity/Decepticon",
     "track": "stars",
     "topic": "trending"
@@ -93,7 +93,7 @@
     "fullName": "jamwithai/production-agentic-rag-course",
     "description": "",
     "language": "Python",
-    "stargazersCount": 10724,
+    "stargazersCount": 11090,
     "url": "https://github.com/jamwithai/production-agentic-rag-course",
     "track": "stars",
     "topic": "trending"
@@ -104,7 +104,7 @@
     "fullName": "openai/plugins",
     "description": "OpenAI Plugins",
     "language": "JavaScript",
-    "stargazersCount": 9590,
+    "stargazersCount": 10577,
     "url": "https://github.com/openai/plugins",
     "track": "stars",
     "topic": "trending"
@@ -115,7 +115,7 @@
     "fullName": "beenuar/AiSOC",
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "language": "Python",
-    "stargazersCount": 9027,
+    "stargazersCount": 9052,
     "url": "https://github.com/beenuar/AiSOC",
     "track": "stars",
     "topic": "trending"
@@ -126,7 +126,7 @@
     "fullName": "koush/scrypted",
     "description": "Scrypted is a high performance video integration and automation platform",
     "language": "TypeScript",
-    "stargazersCount": 6298,
+    "stargazersCount": 6318,
     "url": "https://github.com/koush/scrypted",
     "track": "stars",
     "topic": "trending"
@@ -137,7 +137,7 @@
     "fullName": "sqfcyily/deva",
     "description": "对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。",
     "language": "TypeScript",
-    "stargazersCount": 2323,
+    "stargazersCount": 2396,
     "url": "https://github.com/sqfcyily/deva",
     "track": "stars",
     "topic": "trending"
@@ -148,7 +148,7 @@
     "fullName": "Zaneris/passenger",
     "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
     "language": "C#",
-    "stargazersCount": 1712,
+    "stargazersCount": 2009,
     "url": "https://github.com/Zaneris/passenger",
     "track": "stars",
     "topic": "trending"

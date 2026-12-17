@@ -7,18 +7,17 @@ interface LastSnapshot {
 }
 
 export const lastSnapshot: LastSnapshot = {
-  "week": "2026-W03",
-  "taken": "2026-12-16T13:58:52.501Z",
+  "week": "2026-W04",
+  "taken": "2026-12-17T09:17:45.911Z",
   "counts": {
-    "addyosmani/agent-skills": 125205,
-    "heygen-com/hyperframes": 107932,
-    "shanraisshan/claude-code-best-practice": 70798,
-    "wshobson/agents": 43804,
-    "mksglu/context-mode": 41615,
-    "anthropics/knowledge-work-plugins": 38278,
-    "promptfoo/promptfoo": 28495,
-    "BitterSecurity/Decepticon": 17303,
-    "jamwithai/production-agentic-rag-course": 10724,
-    "openai/plugins": 9590
+    "addyosmani/agent-skills": 125371,
+    "heygen-com/hyperframes": 109244,
+    "shanraisshan/claude-code-best-practice": 71775,
+    "wshobson/agents": 43866,
+    "mksglu/context-mode": 41923,
+    "promptfoo/promptfoo": 28535,
+    "BitterSecurity/Decepticon": 18437,
+    "jamwithai/production-agentic-rag-course": 11090,
+    "openai/plugins": 10577
   }
 };
