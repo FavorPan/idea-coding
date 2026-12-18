@@ -8,16 +8,27 @@ interface LastSnapshot {
 
 export const lastSnapshot: LastSnapshot = {
   "week": "2026-W04",
-  "taken": "2026-12-17T09:17:45.911Z",
+  "taken": "2026-12-18T09:11:22.846Z",
   "counts": {
-    "addyosmani/agent-skills": 125371,
-    "heygen-com/hyperframes": 109244,
-    "shanraisshan/claude-code-best-practice": 71775,
-    "wshobson/agents": 43866,
-    "mksglu/context-mode": 41923,
-    "promptfoo/promptfoo": 28535,
-    "BitterSecurity/Decepticon": 18437,
-    "jamwithai/production-agentic-rag-course": 11090,
-    "openai/plugins": 10577
+    "addyosmani/agent-skills": 125539,
+    "heygen-com/hyperframes": 109820,
+    "shanraisshan/claude-code-best-practice": 72937,
+    "MemPalace/mempalace": 60995,
+    "anthropics/knowledge-work-plugins": 38405,
+    "mastra-ai/mastra": 30264,
+    "yikart/AiToEarn": 30121,
+    "BitterSecurity/Decepticon": 19542,
+    "cloudflare/cloudflare-os": 12092,
+    "openai/plugins": 11693,
+    "jamwithai/production-agentic-rag-course": 11169,
+    "CodeWithCJ/SparkyFitness": 7441,
+    "elder-plinius/T3MP3ST": 7402,
+    "truefoundry/trueforge": 7263,
+    "PenglongHuang/chinese-novelist-skill": 6509,
+    "google-gemini/gemini-skills": 6257,
+    "FB208/OpenBidKit_Yibiao": 3527,
+    "Leonxlnx/cinetic": 3190,
+    "soumatheusgomes/vibe-coding-toolkit": 2687,
+    "Zaneris/passenger": 2248
   }
 };
