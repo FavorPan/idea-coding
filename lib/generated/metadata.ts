@@ -9,11 +9,11 @@ interface GeneratedMeta {
 }
 
 export const generatedMeta: GeneratedMeta = {
-  "refreshedAt": "2026-12-22T09:53:21.788Z",
+  "refreshedAt": "2026-12-23T09:37:07.976Z",
   "topics": [
     "trending"
   ],
-  "totalCandidates": 33,
-  "passedFilters": 31,
+  "totalCandidates": 42,
+  "passedFilters": 28,
   "topNPerTrack": 30
 };
